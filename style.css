@@ -1,12 +1,13 @@
 * {
     margin: 0px;
 }
+body {
+    background-color: whitesmoke
+}
 main {
     display: flex;
     align-items: center;
     flex-direction: column;
-    height: 100vh;
-    width: 100vw;
 }
 .grid1 {
     display: grid;
@@ -18,41 +19,44 @@ main {
     width: 50vw;
     grid-template-columns: 33% 33% 33%;
     grid-template-rows: 40% 20% 40%;
+    color: #000;
+    margin: 4vh 0
 }
 
 .photo {
-    border: 10px solid white;
+    border: 0.5vw solid white;
+    background-color: rgba(105, 105, 105, 0.9);
 }
 
 .photo1 {
     grid-area: photo1;
-    background-color: red;
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("img1/mp.jpg") center / cover no-repeat;
 }
 .photo2 {
     grid-area: photo2;
-    background-color: green
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("img1/men.jpg") center / cover no-repeat;
 }
 .photo3 {
     grid-area: photo3;
-    background-color: yellow;
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("img1/more.jpg") center / cover no-repeat;
 }
 .photo4 {
     grid-area: photo4;
-    background-color: blue;
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("img1/mp2.jpg") center / cover no-repeat;
 }
 .photo5 {
     grid-area: photo5;
-    background-color: purple;
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("img1/micro.png") center / cover no-repeat;
 }
 .photo6 {
     grid-area: photo6;
-    background-color: salmon;
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("img1/online.jpeg") center / cover no-repeat;
 }
 
 header {
     width: 100%;
-    height: 20vh;
-    background-color: gray;
+    height: 10vh;
+    background-color: rgb(80, 80, 80); 
 }
 
 
@@ -62,32 +66,73 @@ header {
     grid-template-areas: 
     "text1 text1 text2 text2"
     "mini1 mini2 mini2 mini3";
-    height: 80vh;
+    height: 70vh;
     width: 80vw;
     grid-template-columns: 33% 17% 17% 33%;
-    grid-template-rows: 50% 50%
+    grid-template-rows: 50% 50%;
+    margin: 4vh 0
 }
 
 .text {
-    background-color: salmon;
-    border: 10px solid white;
+    border: 0.5vw solid white;
+    background-color: rgba(105, 105, 105, 0.9);
 }
-.text1 {
+
+.mini-text { 
+    border: 0.5vw solid white;
+    background-color: rgba(105, 105, 105, 0.9);
+}
+
+.text1 { /* info-grid */
     grid-area: text1;
+    display: grid;
+    grid-template-areas: 
+    "head1 texture"
+    "image1 inside1";
+    grid-template-columns: 34% 66%;
+    grid-template-rows: 15% 85%;
 }
-.text2 {
+.head1 {
+    grid-area: head1;
+    border: 4px solid white;
+}
+.image1 {
+    grid-area: image1;
+    border: 4px solid white;
+}
+.inside1 {
+    grid-area: inside1;
+    border: 4px solid white;
+}
+
+
+.text2 { /* info-grid */
     grid-area: text2;
 }
-.mini1 {
+.mini1 { /* info-grid */
     grid-area: mini1;
 }
-.mini2 {
+.mini2 { /* info-grid */
     grid-area: mini2;
 }
-.mini3 {
+.mini3 { /* info-grid */
     grid-area: mini3;
 }
-.mini-text {
-    background-color: aquamarine;
-    border: 10px solid white;;
+
+.texture {
+    grid-area: texture;
+    border: 4px solid white;
+}
+
+.empty {
+    width: 100%;
+    height: 20vh;
+    background-color: rgb(80, 80, 80); 
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2vh;
+    color: rgba(211, 211, 211, 0.5);
+    font-family: Cambria, sans-serif;
 }
